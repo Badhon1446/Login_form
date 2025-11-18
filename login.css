@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-image: url(IMG20240810182253\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+
+}
+.login{
+    width: 250px;
+    height: 300px;
+    border: 2px transparent black;
+    /*background-color: #92bcc4;*/
+    background-color: rgba(21, 232, 225, 0.521);
+    border-radius: 8px;
+    margin-left: 35%;
+    margin-top: 10%;
+    padding: 20px;
+    padding-bottom: 35px;
+}
+form{
+    text-align: center;
+    color: rgb(78, 70, 70);
+    font-size: 20px;
+    
+}
+h3{
+    text-align: center;
+    color: rgb(15, 2, 2);
+    font-size: 24px;
+    padding-bottom: 15px;
+}
+input{
+    width: 200px;
+    height: 25px;
+    text-align: center;
+    padding-top: 5px ;
+    border-radius: 5px;
+}
+button{
+    width: 200px;
+    height: 30px;
+    margin-top: 18px;
+    text-align: center;
+    border-radius: 5px;
+}
+a{
+    margin-top: 20px;
+    flex-direction: column;
+    padding: 8px;
+    display: inline-block;
+    margin-left: 10px;
+    
+}
+navbar{
+    display: flex;
+    border: solid 1px #0000005a;
+    border-radius: 5px;
+    text-align: center;
+    justify-content: space-between;
+    background-color: #0000006d;
+}
+.logo{
+    display: flex;
+    float: right;  
+    text-align: center; 
+    margin-left: 10px;
+    padding-top: 10px;
+}
+h2{
+    padding-top: 10px;
+    padding-left: 30px;
+    color: white;
+}
+nav{
+    text-align: center;
+    margin-right: 210px;
+    
+
+}
+nav ul{
+    display: flex;
+    gap: 5px;
+    padding: 8px;
+    float: left;
+    
+
+}
+nav ul li{
+    list-style: none;
+    padding-right: 20px;  
+   
+}
+nav ul li a{
+     text-decoration: none;
+     color: white;
+     font-size: 20px;
+     padding: 5px;
+
+}
+.forbadhon{
+    width: 350px;
+    height: 200px;
+    margin-left: 30%;
+    padding: 30px;
+    color: white;
+    text-align: center;
+
+}
+.forbadhon h2{
+    padding: 10px;
+    font-size: 30px;
+}
+.forbadhon p{
+    padding: 10px;
+    
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1c121293;
+    margin-top: 30px;
+
+}
+.footer{
+    margin-top: 15px;
+    text-align: center;
+
+}
+footer h2{
+    text-align: center;
+    color: white;
+    font-style: italic;
+    font-size: 14px;
+}
+footer p{
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    padding-right: 10px;
+}
